@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import styles from "./DisplayRow.module.css";
 import SlideShow from "../SlideShow/SlideShow";
 import { movieInstance } from "../../Utility/MovieInstance";
-import requests from "../../Utility/requestUrls";
+import requests from "../../Utility/RequestUrls.js";
 
 function DisplayRow() {
   useEffect(() => {
