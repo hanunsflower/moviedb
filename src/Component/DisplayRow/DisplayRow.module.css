@@ -2,3 +2,21 @@
     padding-left: 2%;
     background-color: black;
 }
+.mainWrapper {
+    padding-left: 2%;
+    background-color: black;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .mainWrapper {
+        padding-left: 1.5%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .mainWrapper {
+        padding-left: 1%;
+    }
+}

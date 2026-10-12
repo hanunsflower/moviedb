@@ -125,8 +125,8 @@
 
 .notificationBadge{
     position: relative;
-    top: 2px;
-    right: 2px;
+    top: -5px;
+    right: 10px;
     width: 14px;
     height: 14px;
     background-color: #e50914;

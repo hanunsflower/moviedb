@@ -69,3 +69,45 @@
     #111);
     width: 100%;
 }
+
+
+/* Tablet */
+@media (max-width: 768px) {
+    .contents {
+        padding-top: 250px;
+    }
+
+    .title {
+        font-size: 3rem;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .contents {
+        padding-left: 10px;
+        padding-top: 200px;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .description {
+        font-size: 15px;
+        height: auto;
+    }
+
+    .logoImg {
+        width: 100px;
+    }
+
+    .button {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
